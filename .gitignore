@@ -1,0 +1,18 @@
+lfw-deepfunneled/
+__MACOSX/
+*.zip
+**/cv_env/
+**/__pycache__/
+*.pyc
+cv_env/
+.venv/
+env/
+
+# Local images, model weights and generated files
+test_images/
+*.onnx
+sensitivity_map*.npy
+outputs/lfw_results_checkpoint.txt
+.env
+.env.*
+.DS_Store
